@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aguinaldo Gift Check</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body.dark { background: #1f2937; color: #f9fafb; }
+    .snowflake { position: fixed; top: -10px; pointer-events:none; z-index:50; }
+    @keyframes fall { 0%{transform: translateY(0)}100%{transform: translateY(100vh)} }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4 transition-colors duration-500 relative">
+  
+  <!-- Dark Mode Toggle -->
+  <div id="darkToggle" class="absolute top-4 right-4 cursor-pointer text-2xl select-none">🌙</div>
+  
+  <div class="max-w-lg w-full space-y-6 text-center">
+    
+    <!-- Description -->
+    <p class="text-xl md:text-2xl font-semibold text-red-700">
+      Click the button below to reveal your Christmas gift 🎄
+    </p>
+
+    <!-- Claim Button -->
+    <button id="claimBtn" class="px-6 py-3 bg-red-600 text-white rounded-lg shadow-lg hover:bg-red-700 transition">
+      Claim Pamasko
+    </button>
+
+    <!-- Gift Check Display -->
+    <div id="message" class="p-6 border-4 border-dashed border-yellow-400 rounded-lg bg-gradient-to-r from-white to-yellow-50 space-y-2 text-center">
+      <div class="text-lg font-semibold text-gray-700">Your prize will appear here!</div>
+    </div>
+
+    <!-- Download Button -->
+    <button id="downloadBtn" class="px-6 py-2 bg-yellow-400 text-gray-800 rounded-lg shadow hover:bg-yellow-300 transition">
+      Download Your Pamasko
+    </button>
+    
+  </div>
+
+  <!-- Confetti & Snow -->
+  <div id="confetti" class="pointer-events-none absolute inset-0 z-40"></div>
+  <div id="snowContainer" class="pointer-events-none absolute inset-0 z-30"></div>
+
+  <!-- Jingle sound -->
+  <audio id="jingleSound" src="https://actions.google.com/sounds/v1/holiday/christmas_bells.ogg"></audio>
+
+  <script src="main.js"></script>
+</body>
+</html>

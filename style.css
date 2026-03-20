@@ -1,0 +1,18 @@
+/* Confetti animations */
+#confetti i {
+  position: absolute;
+  font-style: normal;
+  transform-origin: center;
+  animation: fall 1500ms linear forwards;
+}
+
+@keyframes fall {
+  0% {opacity:1; transform: translateY(-10vh) rotate(0deg);}
+  100% {opacity:0; transform: translateY(120vh) rotate(720deg);}
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  #wheel {width: 220px; height: 220px;}
+  #centerText {width: 100px; height: 100px;}
+}
